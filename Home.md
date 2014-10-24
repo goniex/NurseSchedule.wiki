@@ -1,7 +1,7 @@
 ## Nurse Schedule
-### opis problemu:
+### Opis problemu:
 Problem dotyczy optymalizacji pracy personelu medycznego w szpitalu. Należy zoptymalizować harmonogram pracy dla 16 pielęgniarek, zatrudnionych na różnych kontraktach godzinowych. Harmonogram ma być opracowany na 35 dni(5 tygodni) i ma zapewnić obsadę personelu na wszystkich zmianach zgodnie z wymaganiami. 
 
-###zespół:
+###Zespół:
 * Imie nazwisko
 
