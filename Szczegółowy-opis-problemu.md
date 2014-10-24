@@ -26,9 +26,9 @@ Night(N) : 23:00 - 07:00,   zawsze 1 pielęgniarka
 * 1 z 12 pielęgniarek nie bierze popołudniowej zmiany (L)
 
 ###Ograniczenia wybrane:
-1. Przez okres Piątek 22.00 - Poniedziałek 00.00 - pielęgniarki nie mają żadnej zmiany, albo co najmniej 2 (Complete Weekend)                 
-3. Dla pracowników dostępnych 30-48 godzin tygodniowo seria nocnych zmian powinna być 2 lub 3. Może być przed inną serią. (przyp. Takie osoby powinny mieć 2 - 3 noce po rząd w innym wypadku naruszamy ograniczenie)             
-5. Przerwa po serii zmian D, E, L to minimum 2 dni
-7. Dla Pracowników dostępnych 0 - 30 godzin tygodniowo, ilość zmian w tygodniu to 2 - 3.
-9. Dla Pracowników dostępnych 0 - 30 godzin tygodniowo, seria zmian w tygodniu to 2 - 3.
-13. Nie powinno być nocnej(N) zmiany po porannej(E)
+* 1. Przez okres Piątek 22.00 - Poniedziałek 00.00 - pielęgniarki nie mają żadnej zmiany, albo co najmniej 2 (Complete Weekend)                 
+* 3. Dla pracowników dostępnych 30-48 godzin tygodniowo seria nocnych zmian powinna być 2 lub 3. Może być przed inną serią. (przyp. Takie osoby powinny mieć 2 - 3 noce po rząd w innym wypadku naruszamy ograniczenie)             
+* 5. Przerwa po serii zmian D, E, L to minimum 2 dni
+* 7. Dla Pracowników dostępnych 0 - 30 godzin tygodniowo, ilość zmian w tygodniu to 2 - 3.
+* 9. Dla Pracowników dostępnych 0 - 30 godzin tygodniowo, seria zmian w tygodniu to 2 - 3.
+* 13. Nie powinno być nocnej(N) zmiany po porannej(E)
