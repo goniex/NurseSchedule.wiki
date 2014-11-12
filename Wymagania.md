@@ -10,6 +10,6 @@
 - logowanie
 - zmiana zdjęcia
 - wyświetlanie całego planu
-- wyświetlanie planu szczegółowego dla konta
+- wyświetlanie planu szczegółowego dla zalogowanego użytkownika
 - drukowanie planu
 
