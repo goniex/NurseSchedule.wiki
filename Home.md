@@ -4,7 +4,7 @@ Problem dotyczy optymalizacji pracy personelu medycznego w szpitalu. Należy zop
 
 ###Zespół:
 
-* Group Leader, Editor : Łukasz R.
-* Technical Lead : Tomasz M.
-* UI Designer, Repository Master : Małgorzata K.
-* Quality Accurance Lead: Krzysztof W., Karol S., Bartłomiej S.
+* **Group Leader, Editor :** Łukasz R.
+* **Technical Lead :** Tomasz M.
+* **UI Designer, Repository Master :** Małgorzata K.
+* **Quality Accurance Lead:** Krzysztof W., Karol S., Bartłomiej S.
