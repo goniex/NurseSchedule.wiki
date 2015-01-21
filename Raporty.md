@@ -9,5 +9,5 @@
 7. [raport z dnia 01.12.2014r](https://docs.google.com/document/d/1SZ9soopQq1kvMecszTm4Cj65K-DYEp0v1wigG9AtbhQ/edit?usp=sharing)
 
 
-Interim Raport (https://docs.google.com/document/d/1Bcp0y_d4s3ElyhBXyhxRD35tUUZyXoK-0M3vdZMJrkA/edit?usp=sharing)
-Final Group Raport (https://docs.google.com/document/d/1UkcdLDTl23szKarmtbVyBodw-pffOt1GodqB87p3B-U/edit?usp=sharing)
+[Interim Raport] (https://docs.google.com/document/d/1Bcp0y_d4s3ElyhBXyhxRD35tUUZyXoK-0M3vdZMJrkA/edit?usp=sharing)
+[Final Group Raport] (https://docs.google.com/document/d/1UkcdLDTl23szKarmtbVyBodw-pffOt1GodqB87p3B-U/edit?usp=sharing)
